@@ -190,22 +190,33 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
           // QUICK ADD BUTTONS
-          Row(
+         
+                        Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.green.shade100,
+                  foregroundColor: Colors.green.shade900,
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                ),
                 onPressed: () {
                   setState(() {
                     todayIncome += 2.50;
                     trips += 1;
                     allTrips.add(Trip(2.50, DateTime.now()));
                   });
-                  saveData(); // Save AFTER the setState closes
+                  saveData();
                 },
-                child: const Text('+ 2.50'),
+                child: const Text('+ 2.50', style: TextStyle(fontWeight: FontWeight.bold)),
               ),
               const SizedBox(width: 10),
               ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.green.shade100,
+                  foregroundColor: Colors.green.shade900,
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                ),
                 onPressed: () {
                   setState(() {
                     todayIncome += 3.50;
@@ -214,10 +225,15 @@ class _HomeScreenState extends State<HomeScreen> {
                   });
                   saveData();
                 },
-                child: const Text('+ 3.50'),
+                child: const Text('+ 3.50', style: TextStyle(fontWeight: FontWeight.bold)),
               ),
               const SizedBox(width: 10),
               ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.green.shade100,
+                  foregroundColor: Colors.green.shade900,
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                ),
                 onPressed: () {
                   setState(() {
                     todayIncome += 5.50;
@@ -226,7 +242,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   });
                   saveData();
                 },
-                child: const Text('+ 5.50'),
+                child: const Text('+ 5.50', style: TextStyle(fontWeight: FontWeight.bold)),
               ),
             ],
           ),
